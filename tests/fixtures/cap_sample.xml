@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<alert xmlns="urn:oasis:names:tc:emergency:cap:1.2">
+  <identifier>PRITHVI-CAP-2026-001</identifier>
+  <sender>imd-alerts@example.org</sender>
+  <sent>2026-01-15T06:00:00Z</sent>
+  <status>Actual</status>
+  <msgType>Alert</msgType>
+  <info>
+    <event>Heavy Rainfall</event>
+    <severity>Severe</severity>
+    <headline>Heavy rainfall warning for Western Himalaya</headline>
+  </info>
+</alert>

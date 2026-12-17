@@ -1,0 +1,23 @@
+{
+  "version": 0.6,
+  "elements": [
+    {
+      "type": "way",
+      "id": 123456,
+      "tags": {
+        "highway": "primary",
+        "name": "NH-5"
+      }
+    },
+    {
+      "type": "node",
+      "id": 789012,
+      "lat": 31.1048,
+      "lon": 77.1734,
+      "tags": {
+        "amenity": "hospital",
+        "name": "IGMC Shimla"
+      }
+    }
+  ]
+}

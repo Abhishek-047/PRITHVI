@@ -1,0 +1,17 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "S2A_MSIL2A_20260115T053000",
+      "properties": {
+        "datetime": "2026-01-15T05:30:00Z",
+        "collection": "sentinel-2-l2a"
+      },
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [[[77.0, 31.0], [78.0, 31.0], [78.0, 32.0], [77.0, 32.0], [77.0, 31.0]]]
+      }
+    }
+  ]
+}

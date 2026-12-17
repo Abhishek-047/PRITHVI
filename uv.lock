@@ -1,0 +1,55 @@
+version = 1
+revision = 5
+requires-python = ">=3.11"
+
+[manifest]
+members = [
+    "prithvi",
+    "prithvi-api",
+    "prithvi-core",
+    "prithvi-hazards",
+    "prithvi-ingest",
+    "prithvi-ml",
+    "prithvi-safepath",
+    "prithvi-twin",
+]
+
+[[package]]
+name = "prithvi"
+version = "0.1.0"
+source = { virtual = "." }
+
+[[package]]
+name = "prithvi-api"
+version = "0.1.0"
+source = { virtual = "packages/api" }
+
+[[package]]
+name = "prithvi-core"
+version = "0.1.0"
+source = { virtual = "packages/core" }
+
+[[package]]
+name = "prithvi-hazards"
+version = "0.1.0"
+source = { virtual = "packages/hazards" }
+
+[[package]]
+name = "prithvi-ingest"
+version = "0.1.0"
+source = { virtual = "packages/ingest" }
+
+[[package]]
+name = "prithvi-ml"
+version = "0.1.0"
+source = { virtual = "packages/ml" }
+
+[[package]]
+name = "prithvi-safepath"
+version = "0.1.0"
+source = { virtual = "packages/safepath" }
+
+[[package]]
+name = "prithvi-twin"
+version = "0.1.0"
+source = { virtual = "packages/twin" }

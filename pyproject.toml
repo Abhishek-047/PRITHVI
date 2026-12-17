@@ -1,0 +1,55 @@
+[project]
+name = "prithvi"
+version = "0.1.0"
+description = "PRITHVI monorepo"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy",
+    "scipy",
+    "rasterio",
+    "shapely",
+    "pyproj",
+    "networkx",
+    "pystac-client",
+    "requests",
+    "httpx",
+    "fastapi",
+    "uvicorn",
+    "mangum",
+    "pydantic>=2",
+    "pyyaml",
+    "pytest",
+    "hypothesis",
+    "ruff",
+    "mypy",
+]
+
+[tool.uv.workspace]
+members = [
+    "packages/core",
+    "packages/ingest",
+    "packages/hazards",
+    "packages/twin",
+    "packages/safepath",
+    "packages/api",
+    "packages/ml",
+]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "B", "SIM"]
+
+[tool.mypy]
+python_version = "3.11"
+strict = true
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["packages/*/src"]
+addopts = "-ra -q"

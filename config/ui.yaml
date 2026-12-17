@@ -1,0 +1,7 @@
+# Frontend UI configuration
+ui:
+  app_title: "PRITHVI"
+  map:
+    default_zoom: 8
+    tile_style: "terrain"
+  refresh_interval_ms: 30000

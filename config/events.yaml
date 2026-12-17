@@ -1,0 +1,21 @@
+events:
+  ASSAM_2022:
+    name: Assam Floods 2022
+    flagship: true
+    bbox: [92.5, 26.0, 93.2, 26.6]
+    stac_collection: sentinel-1-rtc
+    stac_endpoint: https://planetarycomputer.microsoft.com/api/stac/v1/search
+    pre_scene_id: S1A_IW_GRDH_1SDV_20220513T234715_20220513T234740_043199_0528C6_rtc
+    pre_datetime: "2022-05-13T23:47:28Z"
+    post_scene_id: S1A_IW_GRDH_1SDV_20220618T234718_20220618T234743_043724_05385D_rtc
+    post_datetime: "2022-06-18T23:47:30Z"
+  KERALA_2018:
+    name: Kerala Floods 2018
+    flagship: false
+    bbox: [76.2, 9.8, 76.6, 10.2]
+    stac_collection: sentinel-1-rtc
+    stac_endpoint: https://planetarycomputer.microsoft.com/api/stac/v1/search
+    pre_scene_id: S1A_IW_GRDH_1SDV_20180728T004043_20180728T004108_022987_027EB1_rtc
+    pre_datetime: "2018-07-28T00:40:55Z"
+    post_scene_id: S1A_IW_GRDH_1SDV_20180821T004044_20180821T004109_023337_0289D5_rtc
+    post_datetime: "2018-08-21T00:40:57Z"

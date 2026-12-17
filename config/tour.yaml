@@ -1,0 +1,20 @@
+# Guided Demo Tour steps for PRITHVI Command Centre
+tour:
+  title: "PRITHVI Guided Demo Tour"
+  steps:
+    - id: "region"
+      title: "1. Select or Analyse a Region"
+      target: "map-panel"
+      description: "Pan to any area and click 'Analyse this area' to build a local UTM region manifest."
+    - id: "layers"
+      title: "2. Inspect Provenance-Backed Layers"
+      target: "layer-manager"
+      description: "Toggle hazard and infrastructure layers; every layer carries a provenance badge."
+    - id: "timeline"
+      title: "3. Scrub the 0-12h Timeline"
+      target: "time-scrubber"
+      description: "Use the timeline dock or arrow keys to inspect 0h, 3h, 6h, and 12h scenario steps."
+    - id: "safepath"
+      title: "4. Lower-Risk Routing & Fog Mode"
+      target: "safepath-panel"
+      description: "Evaluate lower-estimated-risk routes, departure windows, and emergency 112 guidance."

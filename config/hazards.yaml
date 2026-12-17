@@ -1,0 +1,10 @@
+# Hazard types and model parameters
+hazards:
+  supported:
+    - flood
+    - wildfire
+    - weather
+  weights:
+    flood: 0.45
+    wildfire: 0.30
+    weather: 0.25

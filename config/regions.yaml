@@ -1,0 +1,9 @@
+# Regional definitions and bounding boxes for PRITHVI
+regions:
+  default_region: himalaya_west
+  definitions:
+    himalaya_west:
+      name: "Western Himalaya"
+      bbox: [75.0, 29.0, 81.0, 35.0]
+      crs: "EPSG:4326"
+      timezone: "Asia/Kolkata"

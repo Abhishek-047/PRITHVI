@@ -1,0 +1,4 @@
+# Justified allowlist for scripts/check_no_hardcode.py
+# Format: <relative_path>::<substring>  # <justification>
+apps/web/src/components/MapPanel.tsx::https://tiles.openfreemap.org/styles/positron  # OpenFreeMap keyless public basemap style
+https://tile.openstreetmap.org/

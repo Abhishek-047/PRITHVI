@@ -1,0 +1,23 @@
+# Alerting and risk classification thresholds
+thresholds:
+  risk_levels:
+    low: 0.25
+    moderate: 0.50
+    high: 0.75
+    critical: 0.90
+  safepath:
+    max_slope_deg: 35.0
+    min_clearance_m: 50.0
+  flood:
+    # Sentinel-1 VV change-detection threshold (dB), derived per-region from pre/post stats
+    vv_drop_db: -4.624
+    # JRC GSW occurrence (%) at/above which a pixel is classed as permanent water
+    jrc_permanent_water_occurrence: 50
+    # HAND (m) above which a pixel is excluded from inundation (above likely floodplain)
+    hand_max_m: 15.0
+    # Slope (deg) above which a pixel is excluded from inundation
+    slope_max_deg: 10.0
+    # Minimum flooded fraction for a road edge to be classed inundated/closed
+    road_inundated_fraction: 0.5
+    # Persons per household (rural India estimate) used when WorldPop is unavailable
+    persons_per_household: 5.0

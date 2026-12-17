@@ -1,0 +1,8 @@
+# Deployment and runtime configuration
+deploy:
+  environment: development
+  api:
+    host: "0.0.0.0"
+    port: 8000
+  web:
+    port: 3000

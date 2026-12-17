@@ -1,0 +1,43 @@
+# External data sources and ingestion endpoints (all URLs and parameters config-driven)
+data_sources:
+  planetary_computer_stac:
+    url: https://planetarycomputer.microsoft.com/api/stac/v1
+    sign_url: https://planetarycomputer.microsoft.com/api/sas/v1/sign
+    collections:
+      sentinel1_rtc: sentinel-1-rtc
+      copernicus_dem: cop-dem-glo-30
+      worldcover: esa-worldcover
+      jrc_gsw: jrc-gsw
+    licence: CC-BY-4.0 / Copernicus Open
+    pre_window_days: 60
+    max_pre_scenes: 6
+  earth_search_stac:
+    url: https://earth-search.aws.element84.com/v1
+    collections:
+      copernicus_dem: cop-dem-glo-30
+    licence: Copernicus DEM Licence
+  worldpop:
+    url_template: https://data.worldpop.org/GIS/Population/Global_2000_2020/2020/{iso3}/{iso3_lower}_ppp_2020_UNadj.tif
+    licence: CC-BY-4.0
+  osm_overpass:
+    url: https://overpass-api.de/api/interpreter
+    licence: ODbL-1.0
+    road_network_type: drive
+    facility_amenities:
+      - hospital
+      - clinic
+      - shelter
+      - school
+      - fire_station
+  open_meteo:
+    archive_url: https://archive-api.open-meteo.com/v1/archive
+    forecast_url: https://api.open-meteo.com/v1/forecast
+    hourly_vars:
+      - precipitation
+      - rain
+      - wind_speed_10m
+      - temperature_2m
+    licence: CC-BY-4.0
+  limits:
+    max_disk_gb: 40.0
+    request_timeout_s: 60

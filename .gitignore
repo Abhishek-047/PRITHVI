@@ -1,0 +1,57 @@
+# Secrets
+.env
+*.env
+*.key
+*.pem
+*.secret
+**/secrets/**
+**/credentials/**
+**/service-account*.json
+
+# Data and models (large, not committed)
+data/
+models/
+cache/
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+.eggs/
+*.egg-info/
+dist/
+build/
+
+# Node
+node_modules/
+apps/web/dist/
+apps/web/.vite/
+*.log
+npm-debug.log*
+
+# CDK
+cdk.out/
+*.aws.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Misc
+*.tar.gz
+*.zip
+DOWNLOAD_ME.md
